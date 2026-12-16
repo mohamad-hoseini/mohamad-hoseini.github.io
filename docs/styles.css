@@ -31,6 +31,7 @@ h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; lette
 h1 { font-size: clamp(2.7rem, 6.1vw, 4.35rem); line-height: 1.1; margin-top: .9rem; }
 .lead { font-size: clamp(1.2rem, 2.35vw, 1.53rem); line-height: 1.55; margin-top: 1.55rem; max-width: 790px; }
 .intro-detail { margin-top: 1.2rem; max-width: 745px; color: var(--muted); }
+.education-note { margin-top: .8rem; max-width: 745px; color: var(--muted); font-size: .9rem; }
 .intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.7rem; margin-top: 1.9rem; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 1.4rem; min-height: 48px; padding: .67rem 1.2rem; background: var(--ink); color: white; font-size: .9rem; font-weight: 600; border-radius: 3px; text-decoration: none; }
 .button:hover { background: var(--accent); color: white; }
@@ -47,11 +48,9 @@ h2 { font-size: 2.05rem; line-height: 1.2; }
 .theme-number { color: var(--accent); font-size: .75rem; padding-top: .18rem; font-variant-numeric: tabular-nums; }
 .research-theme h3 { font-size: 1rem; font-weight: 600; margin-bottom: .4rem; }
 .research-theme p { font-size: .94rem; color: var(--muted); }
+.research-note { margin-top: 1.8rem; max-width: 880px; font-size: .9rem; color: var(--muted); }
 .resource-links { display: flex; flex-wrap: wrap; gap: 1.3rem; padding-top: .4rem; font-size: .8rem; font-weight: 600; }
 .tldr { font-size: .88rem; color: var(--muted); margin-top: .6rem; }
-.ongoing-research { border-bottom: 1px solid var(--line); margin-bottom: 1.8rem; padding-bottom: 1.5rem; }
-.ongoing-title { font-size: .95rem; font-weight: 600; margin-top: .8rem; }
-.ongoing-research > p:last-child { font-size: .88rem; color: var(--muted); margin-top: .6rem; }
 .publication-group { font-family: inherit; font-size: .77rem; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: .4rem; }
 .secondary-group { margin-top: 1.8rem; }
 .publication-list { list-style: none; margin: 0; padding: 0; }

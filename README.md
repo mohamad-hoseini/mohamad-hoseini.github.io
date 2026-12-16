@@ -8,10 +8,12 @@ Website: https://mohamad-hoseini.github.io/
 
 - Edit the introduction, research summaries, publications and contact details in `docs/index.html`.
 - Change typography, colors and mobile layout in `docs/styles.css`.
-- Replace `docs/assets/Mohammad_Hosseini_CV_Public.pdf` to update the downloadable CV without changing the links.
+- Replace `docs/assets/Mohammad_Hosseini_CV.pdf` to update the downloadable CV without changing the links. Keep `docs/assets/Mohammad_Hosseini_CV_Public.pdf` synchronized for existing shared links.
 - Commit and push changes to `main`. GitHub Pages republishes the site automatically.
 
-Use the CV as the source of truth and distinguish submitted work from accepted publications. The public PDF excludes the personal phone number and uses the owner's approved broad description of ongoing intracranial foundation-model research. Personal CVs, editable CV sources and review files are not included in this repository.
+Use the CV as the source of truth and distinguish submitted work from accepted publications. The public PDF excludes the personal phone number. The website retains the owner's broad description of the submitted intracranial foundation-model work and has no direct submission link. The PDF preserves the current CV's publication titles, author markers and statuses. Personal CVs, editable CV sources and review files are not included in this repository.
+
+The December 16, 2026 update uses the computer-vision CV prepared from the shared master. Preparation, validation and the public-PDF source are saved outside this public repository in `E:/code/academic_site_review/2026_12_16/`.
 
 ## Local preview
 
