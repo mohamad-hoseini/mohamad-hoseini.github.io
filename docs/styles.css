@@ -56,6 +56,14 @@ h2 { font-size: 2.05rem; line-height: 1.2; }
 .publication-list { list-style: none; margin: 0; padding: 0; }
 .publication-list > li { display: grid; grid-template-columns: 55px minmax(0, 1fr); gap: 1.2rem; padding-block: 1.15rem; border-bottom: 1px solid var(--line); }
 .publication-list > li:last-child { border-bottom: 0; }
+.publication-list > li:has(.paper-media) { grid-template-columns: 55px minmax(0, 1fr) 190px; }
+.paper-media { margin: .2rem 0 0; min-width: 0; }
+.poster-preview { position: relative; display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 4px; background: white; }
+.poster-preview img { display: block; width: 100%; height: auto; }
+.preview-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgb(28 44 53 / 82%); color: white; font-size: .78rem; font-weight: 600; opacity: 0; transition: opacity .16s ease; }
+.poster-preview:hover .preview-overlay, .poster-preview:focus-visible .preview-overlay { opacity: 1; }
+.paper-media figcaption { color: var(--muted); font-size: .7rem; line-height: 1.6; padding-top: .4rem; }
+.paper-media figcaption a { display: block; width: fit-content; font-size: .75rem; font-weight: 600; }
 .publication-year { font-size: .8rem; font-variant-numeric: tabular-nums; padding-top: .12rem; color: var(--muted); }
 .publication-list h4 { font-size: .97rem; font-weight: 600; line-height: 1.55; }
 .publication-list h4 a { color: var(--ink); text-decoration: none; }
@@ -85,6 +93,8 @@ h2 { font-size: 2.05rem; line-height: 1.2; }
   .contact { grid-template-columns: 1fr; gap: 1.6rem; }
   .contact-links { justify-self: start; }
   .publication-list > li { grid-template-columns: 42px minmax(0, 1fr); gap: .6rem; }
+  .publication-list > li:has(.paper-media) { grid-template-columns: 42px minmax(0, 1fr); }
+  .paper-media { grid-column: 2; width: min(100%, 260px); margin-top: .5rem; }
   .site-footer { flex-wrap: wrap; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
