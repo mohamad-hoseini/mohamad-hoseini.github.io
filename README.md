@@ -13,7 +13,7 @@ Website: https://mohamad-hoseini.github.io/
 
 Use the CV as the source of truth and distinguish submitted work from accepted publications. The public PDF excludes the personal phone number. The website retains the owner's broad description of the submitted intracranial foundation-model work and has no direct submission link. The PDF preserves the current CV's publication titles, author markers and statuses. Personal CVs, editable CV sources and review files are not included in this repository.
 
-The December 16, 2026 update uses the computer-vision CV prepared from the shared master. Preparation, validation and the public-PDF source are saved outside this public repository in `E:/code/academic_site_review/2026_12_16/`.
+The December 28, 2026 CV update uses the current December 27 blue-section master layout, including distributed training/data-pipeline skills and the ICLR 2027 arXiv link. Both CV download filenames contain the same two-page public PDF, with the personal phone number omitted. Preparation, validation and the public-PDF source are saved outside this public repository in `E:/code/academic_site_review/2026_12_28/`.
 
 ## Local preview
 
